@@ -1,5 +1,8 @@
 # The Unpaid Doorman
 
+[![make.fun competition](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf.svg)](https://make.fun)
+[![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf/miuoas47-gif/late-work-4bdd24cf-v2-20261218/rank.svg)](https://make.fun)
+[![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf/miuoas47-gif/late-work-4bdd24cf-v2-20261218/reward.svg)](https://make.fun)
 
 An entry for the make.fun competition
 [One Line: The Funniest Excuse for Being Late to Work](https://make.fun/competitions/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf)
